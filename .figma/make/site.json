@@ -1,0 +1,10 @@
+{
+  "description": "Discover personalized job recommendations by connecting social media data to find roles that align with your interests and skills.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
